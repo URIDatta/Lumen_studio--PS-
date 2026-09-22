@@ -1,0 +1,97 @@
+# Dependencies
+
+node_modules/
+**/node_modules/
+
+# Environment variables
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Build output
+
+dist/
+build/
+.vite/
+.next/
+out/
+
+# Logs
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+
+coverage/
+.nyc_output/
+
+# Cache
+
+.cache/
+.parcel-cache/
+.eslintcache
+
+# OS files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editors
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local uploads
+
+uploads/
+server/uploads/
+client/uploads/
+
+# MongoDB local files
+
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+
+tmp/
+temp/
+*.tmp
+
+# Vercel
+
+.vercel/
+
+# Netlify
+
+.netlify/
+
+# Environment / secrets
+
+*.pem
+*.key
+service-account*.json
+
+# Optional OpenAI/API secrets
+
+openai-key.txt
+api-key.txt
